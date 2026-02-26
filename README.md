@@ -1,6 +1,6 @@
 # Warehouse Dashboard - Backend
 
-Real-time warehouse operations dashboard. NestJS API + Next.js frontend (separated reposutirues).
+Real-time warehouse operations dashboard. NestJS API
 
 ---
 
@@ -31,7 +31,7 @@ yarn run dev
 
 → http://localhost:3001
 
-**Demo credentials:** `admin` / `admin123`  |  `viewer` / `viewer123`
+**Demo credentials:** `admin` / `admin123` | `viewer` / `viewer123`
 
 ### 4. Fill MongoDB with data
 
@@ -45,23 +45,22 @@ Clears orders and shipments, then inserts fresh seed data (or imports from `data
 
 ## Project scope coverage
 
-| Requirement | Status | Notes |
-|-------------|--------|-------|
-| **1. Dashboard (read-only)** | | |
-| A. High-level KPIs (top bar) | ✅ | Total orders today, units, pallets, % on-time |
-| B. Operational columns (Kanban) | | |
-| 1. Receiving | ✅ | Shipments (carrier, pallets, dock, status) |
-| 2. Put Away | ✅ | Pallets pending, in progress, available locations, capacity % |
-| 3. Picking | ✅ | Orders, assigned picker, priority score |
-| 4. Pre-Ship Audit | ✅ | Orders, pass % (`auditPassRate`) |
-| 5. Outbound | ✅ | Orders + shipments, at-risk highlight |
-| **2. Order & shipment models** | ✅ | All required fields |
-| **3. Real-time updates** | ✅ | WebSocket (Socket.io) |
-| **4. Admin / control** | ✅ | Admin page, CRUD forms, API, responsive |
-| **5. Prioritization** | ✅ | At-risk (ETA), aging, priority score |
+| Requirement                     | Status | Notes                                                         |
+| ------------------------------- | ------ | ------------------------------------------------------------- |
+| **1. Dashboard (read-only)**    |        |                                                               |
+| A. High-level KPIs (top bar)    | ✅     | Total orders today, units, pallets, % on-time                 |
+| B. Operational columns (Kanban) |        |                                                               |
+| 1. Receiving                    | ✅     | Shipments (carrier, pallets, dock, status)                    |
+| 2. Put Away                     | ✅     | Pallets pending, in progress, available locations, capacity % |
+| 3. Picking                      | ✅     | Orders, assigned picker, priority score                       |
+| 4. Pre-Ship Audit               | ✅     | Orders, pass % (`auditPassRate`)                              |
+| 5. Outbound                     | ✅     | Orders + shipments, at-risk highlight                         |
+| **2. Order & shipment models**  | ✅     | All required fields                                           |
+| **3. Real-time updates**        | ✅     | WebSocket (Socket.io)                                         |
+| **4. Admin / control**          | ✅     | Admin page, CRUD forms, API, responsive                       |
+| **5. Prioritization**           | ✅     | At-risk (ETA), aging, priority score                          |
 
 ---
-
 
 ## Architecture decisions
 
@@ -73,7 +72,7 @@ Clears orders and shipments, then inserts fresh seed data (or imports from `data
 - **ValidationPipe** – DTOs with class-validator; whitelist and forbid non-whitelisted.
 - **CORS** – Explicit origins via `CORS_ORIGIN`.
 - **Next.js rewrites** – `/api/*` and `/socket.io/*` proxied to backend in development.
-- **Polling fallback** – If WebSocket disconnects >30s, fetch every 30s.
+- **Polling fallback** – If WebSocket disconnects >5s, fetch every 30s.
 
 ---
 
