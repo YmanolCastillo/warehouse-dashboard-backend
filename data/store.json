@@ -1,0 +1,194 @@
+{
+  "orders": [
+    {
+      "id": "91e45377-5971-44a8-b212-892a20adf5c9",
+      "status": "Receiving",
+      "units": 120,
+      "lineItems": [
+        {
+          "item": "SKU-001",
+          "quantity": 60
+        }
+      ],
+      "priorityScore": 99,
+      "createdAt": "2026-02-22T02:40:03.205Z",
+      "updatedAt": "2026-02-22T02:46:21.364Z"
+    },
+    {
+      "id": "0bcba1f4-42dc-417f-b580-57088427026a",
+      "status": "Put Away",
+      "units": 200,
+      "lineItems": [
+        {
+          "item": "SKU-003",
+          "quantity": 200
+        }
+      ],
+      "priorityScore": 90,
+      "slotUsagePercent": 35,
+      "palletsInProgress": 2,
+      "availableLocations": 48,
+      "createdAt": "2026-02-21T02:40:03.205Z",
+      "updatedAt": "2026-02-22T02:40:03.205Z"
+    },
+    {
+      "id": "0a6e3a81-f20b-4788-989e-1826a81e1030",
+      "status": "Picking",
+      "units": 45,
+      "lineItems": [
+        {
+          "item": "SKU-004",
+          "quantity": 25
+        },
+        {
+          "item": "SKU-005",
+          "quantity": 20
+        }
+      ],
+      "assignedUser": "Juan Perez",
+      "priorityScore": 72,
+      "createdAt": "2026-02-22T02:40:03.205Z",
+      "updatedAt": "2026-02-22T02:40:03.205Z",
+      "eta": "2026-02-22T04:40:03.205Z"
+    },
+    {
+      "id": "9879a0bc-a755-4108-8e55-7caf934e7e49",
+      "status": "Picking",
+      "units": 80,
+      "lineItems": [
+        {
+          "item": "SKU-006",
+          "quantity": 80
+        }
+      ],
+      "assignedUser": "Maria Garcia",
+      "priorityScore": 65,
+      "createdAt": "2026-02-21T02:40:03.205Z",
+      "updatedAt": "2026-02-22T02:40:03.205Z",
+      "eta": "2026-02-22T03:40:03.205Z"
+    },
+    {
+      "id": "88f4b480-5311-4056-8931-f0d09a89b8c2",
+      "status": "Pre-Ship Audit",
+      "units": 30,
+      "lineItems": [
+        {
+          "item": "SKU-007",
+          "quantity": 30
+        }
+      ],
+      "priorityScore": 95,
+      "createdAt": "2026-02-21T02:40:03.205Z",
+      "updatedAt": "2026-02-22T02:40:03.205Z"
+    },
+    {
+      "id": "4ec64f2c-9a76-4c4e-af5d-b30a89f11caa",
+      "status": "Outbound",
+      "units": 150,
+      "lineItems": [
+        {
+          "item": "SKU-008",
+          "quantity": 100
+        },
+        {
+          "item": "SKU-009",
+          "quantity": 50
+        }
+      ],
+      "priorityScore": 100,
+      "createdAt": "2026-02-21T02:40:03.205Z",
+      "updatedAt": "2026-02-22T02:40:03.205Z",
+      "eta": "2026-02-22T01:40:03.205Z"
+    },
+    {
+      "id": "46ea5baf-0de4-41d7-8e31-308453c166d7",
+      "status": "Picking",
+      "units": 10,
+      "lineItems": [
+        {
+          "item": "SKU-001",
+          "quantity": 10
+        }
+      ],
+      "priorityScore": 100,
+      "createdAt": "2026-02-22T02:50:00.550Z",
+      "updatedAt": "2026-02-22T02:50:00.550Z"
+    },
+    {
+      "id": "0da042b4-092b-4454-bc1e-9203fefbbfff",
+      "status": "Picking",
+      "units": 10,
+      "lineItems": [
+        {
+          "item": "SKU-001",
+          "quantity": 10
+        }
+      ],
+      "priorityScore": 100,
+      "createdAt": "2026-02-22T02:50:59.992Z",
+      "updatedAt": "2026-02-22T02:50:59.992Z"
+    }
+  ],
+  "shipments": [
+    {
+      "id": "1043af94-b877-40f3-afa6-9064b1b3c6d5",
+      "carrier": "FedEx",
+      "eta": "2026-02-22T06:40:03.205Z",
+      "pallets": 12,
+      "dock": "Dock-A",
+      "status": "Scheduled",
+      "createdAt": "2026-02-22T02:40:03.205Z",
+      "updatedAt": "2026-02-22T02:40:03.205Z"
+    },
+    {
+      "id": "49023b4a-f17f-4da9-9fbc-3fad5050de64",
+      "carrier": "UPS",
+      "eta": "2026-02-22T02:40:03.205Z",
+      "pallets": 8,
+      "dock": "Dock-B",
+      "status": "Arrived",
+      "createdAt": "2026-02-21T02:40:03.205Z",
+      "updatedAt": "2026-02-22T02:40:03.205Z"
+    },
+    {
+      "id": "59526d25-3ff4-4515-b3c4-78bb15e5d467",
+      "carrier": "DHL",
+      "eta": "2026-02-22T00:40:03.205Z",
+      "pallets": 15,
+      "dock": "Dock-C",
+      "status": "Unloading",
+      "createdAt": "2026-02-21T02:40:03.205Z",
+      "updatedAt": "2026-02-22T02:40:03.205Z"
+    },
+    {
+      "id": "58603867-f630-4585-bdd1-e121e0e7ac54",
+      "carrier": "USPS",
+      "eta": "2026-02-22T08:40:03.205Z",
+      "pallets": 5,
+      "dock": "Dock-D",
+      "status": "Scheduled",
+      "createdAt": "2026-02-22T02:40:03.205Z",
+      "updatedAt": "2026-02-22T02:40:03.205Z"
+    },
+    {
+      "id": "df93db32-3eaf-4c9b-804d-c449d2fa3c17",
+      "carrier": "FedEx",
+      "eta": "2025-12-31T12:00:00.000Z",
+      "pallets": 5,
+      "dock": "Dock-A",
+      "status": "Scheduled",
+      "createdAt": "2026-02-22T02:50:00.599Z",
+      "updatedAt": "2026-02-22T02:50:00.599Z"
+    },
+    {
+      "id": "b08b016c-d30f-453a-872c-88338ee100cc",
+      "carrier": "FedEx",
+      "eta": "2025-12-31T12:00:00.000Z",
+      "pallets": 5,
+      "dock": "Dock-A",
+      "status": "Scheduled",
+      "createdAt": "2026-02-22T02:51:00.062Z",
+      "updatedAt": "2026-02-22T02:51:00.062Z"
+    }
+  ]
+}
